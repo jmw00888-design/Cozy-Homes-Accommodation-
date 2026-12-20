@@ -1,0 +1,959 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="google-site-verification" content="Znc-uR7MRs2bEl26ExIZWun-oEKFRlk4FzkjZJ5wh-Y" />
+    <title>Cozy Homes | Rest Easy, Feel at Home</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        cream: '#FAF8F5',
+                        forest: '#1E352F',
+                        forestLight: '#2B4C43',
+                        terracotta: '#C86D51',
+                        terracottaHover: '#B55D42',
+                        sand: '#EFEAE1',
+                        charcoal: '#2C2A29',
+                        muted: '#6E6A67'
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'Georgia', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-cream text-charcoal font-sans antialiased selection:bg-terracotta/20 selection:text-forest">
+
+    <!-- Navigation Bar -->
+    <header class="sticky top-0 z-50 bg-cream/90 backdrop-blur-md border-b border-sand transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <a href="#" class="flex items-center gap-2.5 group">
+                    <div class="w-10 h-10 rounded-xl bg-forest text-cream flex items-center justify-center shadow-sm group-hover:bg-terracotta transition-colors">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M3 10.5L12 3l9 7.5V20a1 1 0 01-1 1h-5.5v-6.5h-5V21H4a1 1 0 01-1-1v-9.5z" />
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="font-serif text-xl font-bold text-forest tracking-tight block leading-none">Cozy Homes</span>
+                        <span class="text-[10px] uppercase tracking-widest text-terracotta font-semibold">Accommodation</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-charcoal/80">
+                    <a href="#stays" class="hover:text-terracotta transition-colors">Stays</a>
+                    <a href="#amenities" class="hover:text-terracotta transition-colors">Amenities</a>
+                    <a href="#how-it-works" class="hover:text-terracotta transition-colors">How It Works</a>
+                    <a href="#reviews" class="hover:text-terracotta transition-colors">Reviews</a>
+                    <a href="#contact" class="hover:text-terracotta transition-colors">Contact</a>
+                </nav>
+
+                <!-- CTA & Mobile Toggle -->
+                <div class="flex items-center gap-3">
+                    <a href="#booking" class="hidden sm:inline-flex items-center gap-2 bg-terracotta hover:bg-terracottaHover text-white text-sm font-semibold px-5 py-2.5 rounded-full shadow-sm transition-all transform hover:-translate-y-0.5">
+                        Book a Night
+                    </a>
+                    <button id="mobile-menu-btn" aria-label="Toggle Menu" class="md:hidden p-2 rounded-lg text-forest hover:bg-sand transition-colors">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-sand px-4 pt-2 pb-6 space-y-3 shadow-lg">
+            <a href="#stays" class="block py-2 text-base font-medium text-charcoal hover:text-terracotta">Stays</a>
+            <a href="#amenities" class="block py-2 text-base font-medium text-charcoal hover:text-terracotta">Amenities</a>
+            <a href="#how-it-works" class="block py-2 text-base font-medium text-charcoal hover:text-terracotta">How It Works</a>
+            <a href="#reviews" class="block py-2 text-base font-medium text-charcoal hover:text-terracotta">Reviews</a>
+            <a href="#contact" class="block py-2 text-base font-medium text-charcoal hover:text-terracotta">Contact</a>
+            <a href="#booking" class="block text-center bg-terracotta text-white font-semibold py-3 rounded-full mt-3">Book a Night</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden bg-forest text-white">
+        <!-- Background Image with Warm Overlay -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=1920&q=80"
+                 onerror="this.src='https://placehold.co/1920x1080/1E352F/FAF8F5?text=Cozy+Homes+Suite'"
+                 alt="Warm inviting bedroom suite at Cozy Homes"
+                 class="w-full h-full object-cover object-center opacity-45">
+            <div class="absolute inset-0 bg-gradient-to-r from-forest/95 via-forest/75 to-forest/30"></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 sm:py-32 lg:py-40">
+            <div class="max-w-2xl">
+                <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/20 rounded-full px-4 py-1.5 text-xs font-semibold tracking-wider uppercase text-sand mb-6">
+                    <span class="w-2 h-2 rounded-full bg-terracotta"></span>
+                    Rest Easy, Feel at Home
+                </div>
+                <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight mb-6">
+                    Your Cozy Home Away From Home
+                </h1>
+                <p class="text-lg sm:text-xl text-sand/90 leading-relaxed mb-10 max-w-xl">
+                    Enjoy clean, secure, and restful overnight accommodation designed for solo travelers, couples, families, and business guests looking for comfort and peace of mind.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#stays" class="inline-flex justify-center items-center gap-2 bg-terracotta hover:bg-terracottaHover text-white font-semibold px-8 py-4 rounded-full shadow-lg transition-all transform hover:-translate-y-0.5 text-base">
+                        Explore Stays
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+                        </svg>
+                    </a>
+                    <a href="#booking" class="inline-flex justify-center items-center gap-2 bg-white/10 hover:bg-white/20 backdrop-blur-sm border border-white/30 text-white font-semibold px-8 py-4 rounded-full transition-all text-base">
+                        Book Now
+                    </a>
+                </div>
+
+                <!-- Quick Trust Highlights -->
+                <div class="mt-12 pt-8 border-t border-white/15 grid grid-cols-3 gap-4 sm:gap-8 max-w-lg">
+                    <div>
+                        <p class="font-serif text-2xl sm:text-3xl font-bold text-white">24/7</p>
+                        <p class="text-xs sm:text-sm text-sand/80 mt-0.5">Flexible Check-in</p>
+                    </div>
+                    <div>
+                        <p class="font-serif text-2xl sm:text-3xl font-bold text-white">100%</p>
+                        <p class="text-xs sm:text-sm text-sand/80 mt-0.5">Secure Parking</p>
+                    </div>
+                    <div>
+                        <p class="font-serif text-2xl sm:text-3xl font-bold text-white">4.9★</p>
+                        <p class="text-xs sm:text-sm text-sand/80 mt-0.5">Guest Rating</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Accommodation Stays -->
+    <section id="stays" class="py-20 sm:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-16">
+            <span class="text-terracotta text-xs font-bold uppercase tracking-widest">Curated Accommodation</span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-forest mt-3 mb-4">Warm, Restful Spaces for Every Guest</h2>
+            <p class="text-muted text-base sm:text-lg">
+                Whether you're traveling solo, visiting as a couple, or bringing the whole family together, pick the home that fits your stay.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Card 1: Cozy Studio Suite -->
+            <div class="bg-white rounded-3xl overflow-hidden shadow-sm border border-sand hover:shadow-xl transition-all duration-300 flex flex-col group">
+                <div class="relative h-64 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1598928506311-c55ded91a20c?auto=format&fit=crop&w=800&q=80"
+                         onerror="this.src='https://placehold.co/800x600/EFEAE1/1E352F?text=Cozy+Studio+Suite'"
+                         alt="Cozy Studio Suite"
+                         class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute top-4 left-4 bg-white/95 backdrop-blur-sm text-forest text-xs font-bold px-3.5 py-1.5 rounded-full shadow-sm">
+                        Sleeps 1–2
+                    </div>
+                </div>
+                <div class="p-7 flex flex-col flex-1">
+                    <div class="flex items-start justify-between gap-2 mb-2">
+                        <h3 class="font-serif text-2xl font-bold text-forest">Cozy Studio Suite</h3>
+                    </div>
+                    <p class="text-sm text-muted mb-5">
+                        A peaceful, thoughtfully furnished studio ideal for solo travelers or couples seeking a clean, comfortable night's rest.
+                    </p>
+                    <ul class="space-y-2.5 text-sm text-charcoal/85 mb-7 flex-1">
+                        <li class="flex items-center gap-2.5">
+                            <span class="text-terracotta">✓</span> High-Speed Wi-Fi & Smart TV
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <span class="text-terracotta">✓</span> Hot Shower & Fresh Linens
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <span class="text-terracotta">✓</span> Free Secure Parking
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <span class="text-terracotta">✓</span> Self / Flexible Check-In
+                        </li>
+                    </ul>
+                    <div class="pt-5 border-t border-sand flex items-center justify-between">
+                        <div>
+                            <span class="text-2xl font-bold text-forest">KES 3,500</span>
+                            <span class="text-xs text-muted block">per night</span>
+                        </div>
+                        <button onclick="selectStay('Cozy Studio Suite', 3500)" class="bg-forest hover:bg-terracotta text-white text-sm font-semibold px-5 py-2.5 rounded-full transition-colors">
+                            Select Stay
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2: Executive One-Bedroom (Featured) -->
+            <div class="bg-white rounded-3xl overflow-hidden shadow-md border-2 border-terracotta/40 hover:shadow-2xl transition-all duration-300 flex flex-col group relative">
+                <div class="relative h-64 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=800&q=80"
+                         onerror="this.src='https://placehold.co/800x600/EFEAE1/1E352F?text=Executive+One-Bedroom'"
+                         alt="Executive One-Bedroom"
+                         class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute top-4 left-4 bg-terracotta text-white text-xs font-bold px-3.5 py-1.5 rounded-full shadow-sm">
+                        Most Popular
+                    </div>
+                    <div class="absolute top-4 right-4 bg-white/95 backdrop-blur-sm text-forest text-xs font-bold px-3.5 py-1.5 rounded-full shadow-sm">
+                        Sleeps 2
+                    </div>
+                </div>
+                <div class="p-7 flex flex-col flex-1">
+                    <h3 class="font-serif text-2xl font-bold text-forest mb-2">Executive One-Bedroom</h3>
+                    <p class="text-sm text-muted mb-5">
+                        Spacious living lounge paired with a plush queen bedroom—perfect for unwinding with morning coffee during your stay.
+                    </p>
+                    <ul class="space-y-2.5 text-sm text-charcoal/85 mb-7 flex-1">
+                        <li class="flex items-center gap-2.5">
+                            <span class="text-terracotta">✓</span> Private Lounge & Kitchenette
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <span class="text-terracotta">✓</span> Complimentary Coffee & Tea Bar
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <span class="text-terracotta">✓</span> Free Secure Parking
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <span class="text-terracotta">✓</span> Flexible Late Check-In
+                        </li>
+                    </ul>
+                    <div class="pt-5 border-t border-sand flex items-center justify-between">
+                        <div>
+                            <span class="text-2xl font-bold text-forest">KES 5,500</span>
+                            <span class="text-xs text-muted block">per night</span>
+                        </div>
+                        <button onclick="selectStay('Executive One-Bedroom', 5500)" class="bg-terracotta hover:bg-terracottaHover text-white text-sm font-semibold px-5 py-2.5 rounded-full transition-colors">
+                            Select Stay
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3: Spacious Two-Bedroom Home -->
+            <div class="bg-white rounded-3xl overflow-hidden shadow-sm border border-sand hover:shadow-xl transition-all duration-300 flex flex-col group">
+                <div class="relative h-64 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80"
+                         onerror="this.src='https://placehold.co/800x600/EFEAE1/1E352F?text=Two-Bedroom+Home'"
+                         alt="Spacious Two-Bedroom Home"
+                         class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute top-4 left-4 bg-white/95 backdrop-blur-sm text-forest text-xs font-bold px-3.5 py-1.5 rounded-full shadow-sm">
+                        2BR • Sleeps 4
+                    </div>
+                </div>
+                <div class="p-7 flex flex-col flex-1">
+                    <h3 class="font-serif text-2xl font-bold text-forest mb-2">Spacious Two-Bedroom Home</h3>
+                    <p class="text-sm text-muted mb-5">
+                        A warm two-bedroom home built for families, friends, or colleagues staying together in complete comfort and privacy.
+                    </p>
+                    <ul class="space-y-2.5 text-sm text-charcoal/85 mb-7 flex-1">
+                        <li class="flex items-center gap-2.5">
+                            <span class="text-terracotta">✓</span> Two En-Suite Queen Bedrooms
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <span class="text-terracotta">✓</span> Full Kitchen & Dining Area
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <span class="text-terracotta">✓</span> Parking for 2 Vehicles
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <span class="text-terracotta">✓</span> Flexible 24/7 Check-In
+                        </li>
+                    </ul>
+                    <div class="pt-5 border-t border-sand flex items-center justify-between">
+                        <div>
+                            <span class="text-2xl font-bold text-forest">KES 9,000</span>
+                            <span class="text-xs text-muted block">per night</span>
+                        </div>
+                        <button onclick="selectStay('Spacious Two-Bedroom Home', 9000)" class="bg-forest hover:bg-terracotta text-white text-sm font-semibold px-5 py-2.5 rounded-full transition-colors">
+                            Select Stay
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Amenities Section -->
+    <section id="amenities" class="py-20 bg-sand/60 border-y border-sand">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-terracotta text-xs font-bold uppercase tracking-widest">Why Stay With Us</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-forest mt-3 mb-4">Everything You Need for a Restful Stay</h2>
+                <p class="text-muted text-base">Thoughtful touches that turn an overnight stop into a truly welcoming escape.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+                <!-- Amenity 1 -->
+                <div class="bg-white rounded-2xl p-7 shadow-sm border border-sand/80">
+                    <div class="w-12 h-12 rounded-xl bg-terracotta/10 text-terracotta flex items-center justify-center mb-5">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+                        </svg>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-forest mb-2">Flexible Late Check-In</h3>
+                    <p class="text-sm text-muted leading-relaxed">Arriving late in the evening? Enjoy hassle-free smart lock or host check-in whenever you get in.</p>
+                </div>
+                    <div>
+                        <p class="font-serif text-2xl sm:text-3xl font-bold text-white">100%</p>
+                        <p class="text-xs sm:text-sm text-sand/80 mt-0.5">Secure Parking</p>
+                    </div>
+                    <div>
+                        <p class="font-serif text-2xl sm:text-3xl font-bold text-white">4.9★</p>
+                        <p class="text-xs sm:text-sm text-sand/80 mt-0.5">Guest Rating</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Event Stays -->
+    <section id="stays" class="py-20 sm:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-16">
+            <span class="text-terracotta text-xs font-bold uppercase tracking-widest">Curated Overnight Stays</span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-forest mt-3 mb-4">Warm, Restful Spaces for Every Guest</h2>
+            <p class="text-muted text-base sm:text-lg">
+                Whether you're flying solo to a conference or bringing the wedding crew together, pick the home that fits your night.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Card 1: Studio Retreat -->
+            <div class="bg-white rounded-3xl overflow-hidden shadow-sm border border-sand hover:shadow-xl transition-all duration-300 flex flex-col group">
+                <div class="relative h-64 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1598928506311-c55ded91a20c?auto=format&fit=crop&w=800&q=80"
+                         onerror="this.src='https://placehold.co/800x600/EFEAE1/1E352F?text=Studio+Retreat'"
+                         alt="Studio Retreat"
+                         class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute top-4 left-4 bg-white/95 backdrop-blur-sm text-forest text-xs font-bold px-3.5 py-1.5 rounded-full shadow-sm">
+                        Sleeps 1–2
+                    </div>
+                </div>
+                <div class="p-7 flex flex-col flex-1">
+                    <div class="flex items-start justify-between gap-2 mb-2">
+                        <h3 class="font-serif text-2xl font-bold text-forest">Studio Retreat</h3>
+                    </div>
+                    <p class="text-sm text-muted mb-5">
+                        A peaceful, thoughtfully furnished studio ideal for solo travelers or couples heading home from an evening event.
+                    </p>
+                    <ul class="space-y-2.5 text-sm text-charcoal/85 mb-7 flex-1">
+                        <li class="flex items-center gap-2.5">
+                            <span class="text-terracotta">✓</span> High-Speed Wi-Fi & Smart TV
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <span class="text-terracotta">✓</span> Hot Shower & Fresh Linens
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <span class="text-terracotta">✓</span> Free Secure Parking
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <span class="text-terracotta">✓</span> Self / Late-Night Check-In
+                        </li>
+                    </ul>
+                    <div class="pt-5 border-t border-sand flex items-center justify-between">
+                        <div>
+                            <span class="text-2xl font-bold text-forest">KES 3,500</span>
+                            <span class="text-xs text-muted block">per night</span>
+                        </div>
+                        <button onclick="selectStay('Studio Retreat', 3500)" class="bg-forest hover:bg-terracotta text-white text-sm font-semibold px-5 py-2.5 rounded-full transition-colors">
+                            Select Stay
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2: Cozy 1-Bedroom Suite (Featured) -->
+            <div class="bg-white rounded-3xl overflow-hidden shadow-md border-2 border-terracotta/40 hover:shadow-2xl transition-all duration-300 flex flex-col group relative">
+                <div class="relative h-64 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=800&q=80"
+                         onerror="this.src='https://placehold.co/800x600/EFEAE1/1E352F?text=1-Bedroom+Suite'"
+                         alt="Cozy 1-Bedroom Suite"
+                         class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute top-4 left-4 bg-terracotta text-white text-xs font-bold px-3.5 py-1.5 rounded-full shadow-sm">
+                        Most Popular
+                    </div>
+                    <div class="absolute top-4 right-4 bg-white/95 backdrop-blur-sm text-forest text-xs font-bold px-3.5 py-1.5 rounded-full shadow-sm">
+                        Sleeps 2
+                    </div>
+                </div>
+                <div class="p-7 flex flex-col flex-1">
+                    <h3 class="font-serif text-2xl font-bold text-forest mb-2">Cozy 1-Bedroom Suite</h3>
+                    <p class="text-sm text-muted mb-5">
+                        Spacious living lounge paired with a plush queen bedroom—perfect for unwinding with morning coffee after the party.
+                    </p>
+                    <ul class="space-y-2.5 text-sm text-charcoal/85 mb-7 flex-1">
+                        <li class="flex items-center gap-2.5">
+                            <span class="text-terracotta">✓</span> Private Lounge & Kitchenette
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <span class="text-terracotta">✓</span> Complimentary Coffee & Tea Bar
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <span class="text-terracotta">✓</span> Free Secure Parking
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <span class="text-terracotta">✓</span> Flexible Late Check-In
+                        </li>
+                    </ul>
+                    <div class="pt-5 border-t border-sand flex items-center justify-between">
+                        <div>
+                            <span class="text-2xl font-bold text-forest">KES 5,500</span>
+                            <span class="text-xs text-muted block">per night</span>
+                        </div>
+                        <button onclick="selectStay('Cozy 1-Bedroom Suite', 5500)" class="bg-terracotta hover:bg-terracottaHover text-white text-sm font-semibold px-5 py-2.5 rounded-full transition-colors">
+                            Select Stay
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3: Group Event House -->
+            <div class="bg-white rounded-3xl overflow-hidden shadow-sm border border-sand hover:shadow-xl transition-all duration-300 flex flex-col group">
+                <div class="relative h-64 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80"
+                         onerror="this.src='https://placehold.co/800x600/EFEAE1/1E352F?text=Group+Event+House'"
+                         alt="Group Event House"
+                         class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    <div class="absolute top-4 left-4 bg-white/95 backdrop-blur-sm text-forest text-xs font-bold px-3.5 py-1.5 rounded-full shadow-sm">
+                        2BR • Sleeps 4
+                    </div>
+                </div>
+                <div class="p-7 flex flex-col flex-1">
+                    <h3 class="font-serif text-2xl font-bold text-forest mb-2">Group Event House</h3>
+                    <p class="text-sm text-muted mb-5">
+                        A warm two-bedroom home built for friends, families, or corporate teams attending the same celebration together.
+                    </p>
+                    <ul class="space-y-2.5 text-sm text-charcoal/85 mb-7 flex-1">
+                        <li class="flex items-center gap-2.5">
+                            <span class="text-terracotta">✓</span> Two En-Suite Queen Bedrooms
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <span class="text-terracotta">✓</span> Full Kitchen & Dining Area
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <span class="text-terracotta">✓</span> Parking for 2 Vehicles
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <span class="text-terracotta">✓</span> Dedicated Event Late Check-In
+                        </li>
+                    </ul>
+                    <div class="pt-5 border-t border-sand flex items-center justify-between">
+                        <div>
+                            <span class="text-2xl font-bold text-forest">KES 9,000</span>
+                            <span class="text-xs text-muted block">per night</span>
+                        </div>
+                        <button onclick="selectStay('Group Event House (2BR)', 9000)" class="bg-forest hover:bg-terracotta text-white text-sm font-semibold px-5 py-2.5 rounded-full transition-colors">
+                            Select Stay
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Amenities Section -->
+    <section id="amenities" class="py-20 bg-sand/60 border-y border-sand">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-terracotta text-xs font-bold uppercase tracking-widest">Why Stay With Us</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-forest mt-3 mb-4">Everything You Need After a Big Night</h2>
+                <p class="text-muted text-base">Thoughtful touches that turn an overnight stop into a truly restful escape.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+                <!-- Amenity 1 -->
+                <div class="bg-white rounded-2xl p-7 shadow-sm border border-sand/80">
+                    <div class="w-12 h-12 rounded-xl bg-terracotta/10 text-terracotta flex items-center justify-center mb-5">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+                        </svg>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-forest mb-2">Late-Night Event Check-In</h3>
+                    <p class="text-sm text-muted leading-relaxed">Concerts and weddings run late. Arrive comfortably after midnight with hassle-free smart lock or host check-in.</p>
+                </div>
+
+                <!-- Amenity 2 -->
+                <div class="bg-white rounded-2xl p-7 shadow-sm border border-sand/80">
+                    <div class="w-12 h-12 rounded-xl bg-terracotta/10 text-terracotta flex items-center justify-center mb-5">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                        </svg>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-forest mb-2">Free Secure Parking</h3>
+                    <p class="text-sm text-muted leading-relaxed">Gated, well-lit private parking with 24/7 security so your vehicle stays completely safe overnight.</p>
+                </div>
+
+                <!-- Amenity 3 -->
+                <div class="bg-white rounded-2xl p-7 shadow-sm border border-sand/80">
+                    <div class="w-12 h-12 rounded-xl bg-terracotta/10 text-terracotta flex items-center justify-center mb-5">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M8.111 16.404a5.5 5.5 0 017.778 0M12 20h.01m-7.08-7.071c3.904-3.905 10.236-3.905 14.141 0M1.394 9.393c5.857-5.857 15.355-5.857 21.213 0" />
+                        </svg>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-forest mb-2">High-Speed Wi-Fi & Smart TV</h3>
+                    <p class="text-sm text-muted leading-relaxed">Stay connected, catch up on work, or wind down with your favorite shows on fast fiber internet.</p>
+                </div>
+
+                <!-- Amenity 4 -->
+                <div class="bg-white rounded-2xl p-7 shadow-sm border border-sand/80">
+                    <div class="w-12 h-12 rounded-xl bg-terracotta/10 text-terracotta flex items-center justify-center mb-5">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
+                        </svg>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-forest mb-2">Fresh Linens & Hot Showers</h3>
+                    <p class="text-sm text-muted leading-relaxed">Crisp hotel-grade bedding, fluffy towels, and reliable instant hot water waiting for you after a long day.</p>
+                </div>
+
+                <!-- Amenity 5 -->
+                <div class="bg-white rounded-2xl p-7 shadow-sm border border-sand/80">
+                    <div class="w-12 h-12 rounded-xl bg-terracotta/10 text-terracotta flex items-center justify-center mb-5">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M18 8h1a4 4 0 010 8h-1M2 8h16v9a4 4 0 01-4 4H6a4 4 0 01-4-4V8zM6 1v3M10 1v3M14 1v3" />
+                        </svg>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-forest mb-2">Morning Coffee & Kitchenette</h3>
+                    <p class="text-sm text-muted leading-relaxed">Start your morning slowly with complimentary Kenyan coffee, herbal teas, and a fully equipped kitchenette.</p>
+                </div>
+
+                <!-- Amenity 6 -->
+                <div class="bg-white rounded-2xl p-7 shadow-sm border border-sand/80">
+                    <div class="w-12 h-12 rounded-xl bg-terracotta/10 text-terracotta flex items-center justify-center mb-5">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
+                        </svg>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-forest mb-2">Quiet & Safe Neighborhood</h3>
+                    <p class="text-sm text-muted leading-relaxed">Tucked in a calm, leafy residential area so you get deep, uninterrupted sleep every night.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how-it-works" class="py-20 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-16">
+            <span class="text-terracotta text-xs font-bold uppercase tracking-widest">Simple & Effortless</span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-forest mt-3">How It Works</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-10 relative">
+            <!-- Step 1 -->
+            <div class="text-center relative">
+                <div class="w-16 h-16 mx-auto rounded-full bg-forest text-white font-serif text-2xl font-bold flex items-center justify-center shadow-md mb-6">
+                    1
+                </div>
+                <h3 class="font-serif text-xl font-bold text-forest mb-2">Pick Your Room or Home</h3>
+                <p class="text-sm text-muted leading-relaxed max-w-xs mx-auto">Browse our cozy studios, executive one-bedroom suites, or spacious two-bedroom homes tailored to your stay.</p>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="text-center relative">
+                <div class="w-16 h-16 mx-auto rounded-full bg-terracotta text-white font-serif text-2xl font-bold flex items-center justify-center shadow-md mb-6">
+                    2
+                </div>
+                <h3 class="font-serif text-xl font-bold text-forest mb-2">Reserve Your Dates</h3>
+                <p class="text-sm text-muted leading-relaxed max-w-xs mx-auto">Fill out the quick booking form below with your check-in and check-out dates to lock in your stay instantly.</p>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="text-center relative">
+                <div class="w-16 h-16 mx-auto rounded-full bg-forest text-white font-serif text-2xl font-bold flex items-center justify-center shadow-md mb-6">
+                    3
+                </div>
+                <h3 class="font-serif text-xl font-bold text-forest mb-2">Check In & Unwind</h3>
+                <p class="text-sm text-muted leading-relaxed max-w-xs mx-auto">Head straight over whenever you're ready. Your warm, spotless home will be waiting for you.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Booking Section -->
+    <section id="booking" class="py-20 bg-forest text-white relative overflow-hidden">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center mb-12">
+                <span class="text-terracotta text-xs font-bold uppercase tracking-widest">Instant Reservation</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold mt-3 mb-3">Book Your Stay</h2>
+                <p class="text-sand/85 text-base max-w-xl mx-auto">Select your accommodation and dates to see your exact total. Confirming sends your booking reference right to your screen and WhatsApp.</p>
+            </div>
+
+            <!-- Booking Form Card -->
+            <div class="bg-white text-charcoal rounded-3xl p-6 sm:p-10 shadow-2xl">
+                <form id="booking-form" class="space-y-6">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <!-- Room Type -->
+                        <div>
+                            <label for="room-type" class="block text-xs font-bold uppercase tracking-wider text-forest mb-2">Select Stay</label>
+                            <select id="room-type" name="roomType" required class="w-full bg-cream border border-sand rounded-xl px-4 py-3 text-sm font-medium text-charcoal focus:outline-none focus:ring-2 focus:ring-terracotta">
+                                <option value="Cozy Studio Suite" data-rate="3500">Cozy Studio Suite — KES 3,500 / night</option>
+                                <option value="Executive One-Bedroom" data-rate="5500" selected>Executive One-Bedroom — KES 5,500 / night</option>
+                                <option value="Spacious Two-Bedroom Home" data-rate="9000">Spacious Two-Bedroom Home — KES 9,000 / night</option>
+                            </select>
+                        </div>
+
+                        <!-- Special Requests (Optional) -->
+                        <div>
+                            <label for="special-request" class="block text-xs font-bold uppercase tracking-wider text-forest mb-2">Special Request <span class="text-muted font-normal lowercase">(optional)</span></label>
+                            <input type="text" id="special-request" name="specialRequest" placeholder="e.g., Late check-in, extra pillow" class="w-full bg-cream border border-sand rounded-xl px-4 py-3 text-sm text-charcoal focus:outline-none focus:ring-2 focus:ring-terracotta">
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+                        <!-- Check-in Date -->
+                        <div>
+                            <label for="checkin-date" class="block text-xs font-bold uppercase tracking-wider text-forest mb-2">Check-In Date</label>
+                            <input type="date" id="checkin-date" name="checkinDate" required class="w-full bg-cream border border-sand rounded-xl px-4 py-3 text-sm text-charcoal focus:outline-none focus:ring-2 focus:ring-terracotta">
+                        </div>
+
+                        <!-- Check-out Date -->
+                        <div>
+                            <label for="checkout-date" class="block text-xs font-bold uppercase tracking-wider text-forest mb-2">Check-Out Date</label>
+                            <input type="date" id="checkout-date" name="checkoutDate" required class="w-full bg-cream border border-sand rounded-xl px-4 py-3 text-sm text-charcoal focus:outline-none focus:ring-2 focus:ring-terracotta">
+                        </div>
+
+                        <!-- Guests -->
+                        <div>
+                            <label for="guests" class="block text-xs font-bold uppercase tracking-wider text-forest mb-2">Guests</label>
+                            <select id="guests" name="guests" class="w-full bg-cream border border-sand rounded-xl px-4 py-3 text-sm text-charcoal focus:outline-none focus:ring-2 focus:ring-terracotta">
+                                <option value="1">1 Guest</option>
+                                <option value="2" selected>2 Guests</option>
+                                <option value="3">3 Guests</option>
+                                <option value="4">4 Guests</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <!-- Full Name -->
+                        <div>
+                            <label for="full-name" class="block text-xs font-bold uppercase tracking-wider text-forest mb-2">Full Name</label>
+                            <input type="text" id="full-name" name="fullName" required placeholder="Your full name" class="w-full bg-cream border border-sand rounded-xl px-4 py-3 text-sm text-charcoal focus:outline-none focus:ring-2 focus:ring-terracotta">
+                        </div>
+
+                        <!-- Phone / WhatsApp -->
+                        <div>
+                            <label for="phone" class="block text-xs font-bold uppercase tracking-wider text-forest mb-2">Phone / WhatsApp Number</label>
+                            <input type="tel" id="phone" name="phone" required placeholder="0794 690 774" class="w-full bg-cream border border-sand rounded-xl px-4 py-3 text-sm text-charcoal focus:outline-none focus:ring-2 focus:ring-terracotta">
+                        </div>
+                    </div>
+
+                    <!-- Dynamic Price Summary -->
+                    <div class="bg-sand/70 rounded-2xl p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 border border-sand">
+                        <div>
+                            <p class="text-xs font-bold uppercase tracking-wider text-muted">Estimated Total</p>
+                            <p id="price-breakdown" class="text-sm text-charcoal font-medium mt-0.5">1 night × KES 5,500</p>
+                        </div>
+                        <div class="text-left sm:text-right">
+                            <span id="total-price" class="font-serif text-3xl font-bold text-forest">KES 5,500</span>
+                        </div>
+                    </div>
+
+                    <!-- Error Message Box (No alert()) -->
+                    <div id="form-error" class="hidden bg-red-50 border border-red-200 text-red-700 text-sm px-4 py-3 rounded-xl"></div>
+
+                    <!-- Submit Button -->
+                    <button type="submit" class="w-full bg-terracotta hover:bg-terracottaHover text-white font-bold py-4 rounded-full shadow-lg transition-all text-base transform hover:-translate-y-0.5">
+                        Confirm Reservation Request
+                    </button>
+                </form>
+
+                <!-- Confirmation Receipt (Hidden initially) -->
+                <div id="confirmation-receipt" class="hidden text-center py-6 space-y-6">
+                    <div class="w-16 h-16 mx-auto rounded-full bg-green-100 text-green-700 flex items-center justify-center">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                        </svg>
+                    </div>
+                    <div>
+                        <h3 class="font-serif text-3xl font-bold text-forest">You're All Set!</h3>
+                        <p class="text-muted text-sm mt-1">Your reservation request has been generated.</p>
+                    </div>
+                    <div class="bg-cream border border-sand rounded-2xl p-6 text-left max-w-md mx-auto space-y-3 text-sm">
+                        <div class="flex justify-between border-b border-sand pb-2">
+                            <span class="text-muted">Reference</span>
+                            <span id="ref-code" class="font-bold text-terracotta">CH-2026-000</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-muted">Guest</span>
+                            <span id="receipt-name" class="font-semibold text-forest"></span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-muted">Stay</span>
+                            <span id="receipt-room" class="font-semibold text-forest"></span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-muted">Dates</span>
+                            <span id="receipt-dates" class="font-semibold text-forest"></span>
+                        </div>
+                        <div class="flex justify-between border-t border-sand pt-2">
+                            <span class="text-muted font-semibold">Total Estimate</span>
+                            <span id="receipt-total" class="font-bold text-forest"></span>
+                        </div>
+                    </div>
+                    <div class="flex flex-col sm:flex-row justify-center gap-3 pt-2">
+                        <a id="whatsapp-link" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 bg-[#25D366] hover:bg-[#1ebe5a] text-white font-semibold px-7 py-3.5 rounded-full shadow-md transition-all">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+                            </svg>
+                            Send via WhatsApp
+                        </a>
+                        <button onclick="resetBookingForm()" class="inline-flex items-center justify-center bg-sand hover:bg-sand/80 text-forest font-semibold px-7 py-3.5 rounded-full transition-colors">
+                            Make Another Booking
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Guest Reviews -->
+    <section id="reviews" class="py-20 sm:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-16">
+            <span class="text-terracotta text-xs font-bold uppercase tracking-widest">Guest Stories</span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-forest mt-3">Loved by Our Guests</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Review 1 -->
+            <div class="bg-white rounded-3xl p-8 shadow-sm border border-sand flex flex-col justify-between">
+                <div>
+                    <div class="text-terracotta text-sm mb-4">★★★★★</div>
+                    <p class="text-charcoal/90 leading-relaxed mb-6 italic">
+                        "Checking into the Executive One-Bedroom felt like pure comfort. Hot shower, crisp sheets, quiet neighborhood, and a lovely morning coffee setup!"
+                    </p>
+                </div>
+                <div>
+                    <p class="font-serif font-bold text-forest">Grace Mwangi</p>
+                    <p class="text-xs text-muted">Weekend Guest • Executive One-Bedroom</p>
+                </div>
+            </div>
+
+            <!-- Review 2 -->
+            <div class="bg-white rounded-3xl p-8 shadow-sm border border-sand flex flex-col justify-between">
+                <div>
+                    <div class="text-terracotta text-sm mb-4">★★★★★</div>
+                    <p class="text-charcoal/90 leading-relaxed mb-6 italic">
+                        "Our family of four booked the Spacious Two-Bedroom Home for a weekend stay. Great Wi-Fi, secure parking for our cars, and super clean rooms throughout."
+                    </p>
+                </div>
+                <div>
+                    <p class="font-serif font-bold text-forest">David Ochieng</p>
+                    <p class="text-xs text-muted">Family Stay • Spacious Two-Bedroom Home</p>
+                </div>
+            </div>
+
+            <!-- Review 3 -->
+            <div class="bg-white rounded-3xl p-8 shadow-sm border border-sand flex flex-col justify-between">
+                <div>
+                    <div class="text-terracotta text-sm mb-4">★★★★★</div>
+                    <p class="text-charcoal/90 leading-relaxed mb-6 italic">
+                        "Loved how easy the flexible check-in was when my flight landed late. The Cozy Studio Suite was spotless, quiet, and felt genuinely warm and welcoming."
+                    </p>
+                </div>
+                <div>
+                    <p class="font-serif font-bold text-forest">Amina Hassan</p>
+                    <p class="text-xs text-muted">Business Traveler • Cozy Studio Suite</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-forest text-sand/90 pt-16 pb-10 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-10 pb-12 border-b border-white/10">
+                <!-- Brand Summary -->
+                <div class="md:col-span-2">
+                    <span class="font-serif text-2xl font-bold text-white tracking-tight block">Cozy Homes</span>
+                    <p class="text-xs uppercase tracking-widest text-terracotta font-semibold mt-1 mb-4">Rest Easy, Feel at Home</p>
+                    <p class="text-sm text-sand/75 leading-relaxed max-w-sm">
+                        Warm, clean, and secure overnight accommodation crafted for solo travelers, couples, families, and business guests in Nairobi.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-white font-semibold text-sm uppercase tracking-wider mb-4">Quick Links</h4>
+                    <ul class="space-y-2.5 text-sm text-sand/75">
+                        <li><a href="#stays" class="hover:text-terracotta transition-colors">Explore Stays</a></li>
+                        <li><a href="#amenities" class="hover:text-terracotta transition-colors">Amenities</a></li>
+                        <li><a href="#how-it-works" class="hover:text-terracotta transition-colors">How It Works</a></li>
+                        <li><a href="#booking" class="hover:text-terracotta transition-colors">Book a Stay</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact & Policy -->
+                <div>
+                    <h4 class="text-white font-semibold text-sm uppercase tracking-wider mb-4">Contact</h4>
+                    <ul class="space-y-2.5 text-sm text-sand/75">
+                        <li>Nairobi, Kenya</li>
+                        <li><a href="tel:0794690774" class="hover:text-terracotta transition-colors">0794 690 774</a></li>
+                        <li><a href="mailto:jmw00888@gmail.com" class="hover:text-terracotta transition-colors">jmw00888@gmail.com</a></li>
+                        <li class="pt-2 text-xs text-sand/60">Flexible Check-in: 2:00 PM – Late<br>Check-out: 11:00 AM</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-sand/60">
+                <p>&copy; 2026 Cozy Homes. All rights reserved.</p>
+                <p>Warm, comfortable overnight accommodation for every guest.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive JavaScript -->
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+
+        // Booking Elements
+        const roomSelect = document.getElementById('room-type');
+        const checkinInput = document.getElementById('checkin-date');
+        const checkoutInput = document.getElementById('checkout-date');
+        const priceBreakdown = document.getElementById('price-breakdown');
+        const totalPriceEl = document.getElementById('total-price');
+        const bookingForm = document.getElementById('booking-form');
+        const formError = document.getElementById('form-error');
+        const confirmationReceipt = document.getElementById('confirmation-receipt');
+
+        // Set Default Dates (Today & Tomorrow)
+        function setDefaultDates() {
+            const today = new Date();
+            const tomorrow = new Date(today);
+            tomorrow.setDate(tomorrow.getDate() + 1);
+
+            const formatDate = (d) => d.toISOString().split('T')[0];
+            checkinInput.value = formatDate(today);
+            checkinInput.min = formatDate(today);
+            checkoutInput.value = formatDate(tomorrow);
+            checkoutInput.min = formatDate(tomorrow);
+        }
+
+        // Format Currency
+        function formatKES(amount) {
+            return 'KES ' + amount.toLocaleString('en-KE');
+        }
+
+        // Calculate Nights & Total
+        function updatePriceCalculation() {
+            const selectedOption = roomSelect.options[roomSelect.selectedIndex];
+            const rate = parseInt(selectedOption.getAttribute('data-rate'), 10) || 0;
+
+            const start = new Date(checkinInput.value);
+            const end = new Date(checkoutInput.value);
+            let nights = Math.round((end - start) / (1000 * 60 * 60 * 24));
+
+            if (isNaN(nights) || nights < 1) {
+                nights = 1;
+            }
+
+            const total = nights * rate;
+            priceBreakdown.textContent = `${nights} ${nights === 1 ? 'night' : 'nights'} × ${formatKES(rate)}`;
+            totalPriceEl.textContent = formatKES(total);
+            return { nights, rate, total };
+        }
+
+        // Pre-fill Stay from Cards
+        window.selectStay = function(roomName, rate) {
+            for (let i = 0; i < roomSelect.options.length; i++) {
+                if (roomSelect.options[i].value === roomName) {
+                    roomSelect.selectedIndex = i;
+                    break;
+                }
+            }
+            updatePriceCalculation();
+            document.getElementById('booking').scrollIntoView({ behavior: 'smooth' });
+        };
+
+        // Ensure check-out is after check-in
+        checkinInput.addEventListener('change', () => {
+            const start = new Date(checkinInput.value);
+            const end = new Date(checkoutInput.value);
+            if (end <= start) {
+                const nextDay = new Date(start);
+                nextDay.setDate(nextDay.getDate() + 1);
+                checkoutInput.value = nextDay.toISOString().split('T')[0];
+            }
+            checkoutInput.min = checkinInput.value;
+            updatePriceCalculation();
+        });
+
+        checkoutInput.addEventListener('change', updatePriceCalculation);
+        roomSelect.addEventListener('change', updatePriceCalculation);
+
+        // Handle Form Submission
+        bookingForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            formError.classList.add('hidden');
+
+            const start = new Date(checkinInput.value);
+            const end = new Date(checkoutInput.value);
+            if (end <= start) {
+                formError.textContent = 'Check-out date must be at least one night after check-in.';
+                formError.classList.remove('hidden');
+                return;
+            }
+
+            const fullName = document.getElementById('full-name').value.trim();
+            const phone = document.getElementById('phone').value.trim();
+            const specialRequest = document.getElementById('special-request').value.trim();
+            const roomType = roomSelect.value;
+            const guests = document.getElementById('guests').value;
+            const { nights, total } = updatePriceCalculation();
+
+            const refNum = 'CH-2026-' + Math.floor(100 + Math.random() * 900);
+
+            document.getElementById('ref-code').textContent = refNum;
+            document.getElementById('receipt-name').textContent = fullName;
+            document.getElementById('receipt-room').textContent = roomType;
+            document.getElementById('receipt-dates').textContent = `${checkinInput.value} to ${checkoutInput.value} (${nights}n)`;
+            document.getElementById('receipt-total').textContent = formatKES(total);
+
+            const waMessage = encodeURIComponent(
+                `Hello Cozy Homes! I'd like to confirm my accommodation booking:\n` +
+                `• Ref: ${refNum}\n` +
+                `• Name: ${fullName}\n` +
+                `• Stay: ${roomType}\n` +
+                `• Guests: ${guests}\n` +
+                `• Dates: ${checkinInput.value} to ${checkoutInput.value} (${nights} night${nights > 1 ? 's' : ''})\n` +
+                (specialRequest ? `• Request: ${specialRequest}\n` : '') +
+                `• Total Estimate: ${formatKES(total)}\n` +
+                `• Phone: ${phone}`
+            );
+
+            document.getElementById('whatsapp-link').href = `https://wa.me/254794690774?text=${waMessage}`;
+
+            bookingForm.classList.add('hidden');
+            confirmationReceipt.classList.remove('hidden');
+        });
+
+        window.resetBookingForm = function() {
+            bookingForm.reset();
+            setDefaultDates();
+            updatePriceCalculation();
+            confirmationReceipt.classList.add('hidden');
+            bookingForm.classList.remove('hidden');
+        };
+
+        // Initialize on load
+        setDefaultDates();
+        updatePriceCalculation();
+    </script>
+</body>
+</html>
